@@ -1,0 +1,7 @@
+Django
+imutils
+matplotlib
+numpy
+opencv-contrib-python
+pandas
+Pillow
